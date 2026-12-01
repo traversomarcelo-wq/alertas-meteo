@@ -1,5 +1,16 @@
 {
   "ok": true,
-  "actualizado": "2026-12-01T04:06:12.991Z",
-  "alertas": []
+  "actualizado": "2026-12-01T22:43:51.485Z",
+  "alertas": [
+    {
+      "nivel": "amarillo",
+      "evento": "Viento",
+      "titulo": "Viento",
+      "descripcion": "El &#xE1;rea ser&#xE1; afectada por vientos del sector sur, con velocidades entre 30 y 45 km/h con r&#xE1;fagas que pueden alcanzar los 70 km/h.",
+      "instruccion": "1- Evit&#xE1; salir. 2- Retir&#xE1; o asegur&#xE1; objetos que puedan ser arrastrados por el viento, como macetas, sillas o toldos. 3- Cerr&#xE1; y alejate de puertas y ventanas. 4- No te refugies debajo de marquesinas, carteles publicitarios, &#xE1;rboles o postes. 5- Ten&#xE9; precauci&#xF3;n al conducir.",
+      "desde": "2026-12-02T09:00:00-03:00",
+      "hasta": "2026-12-02T14:59:59-03:00",
+      "enviado": "2026-12-01T21:08:13-03:00"
+    }
+  ]
 }
