@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "actualizado": "2026-12-23T00:49:08.238Z",
+  "actualizado": "2026-12-23T06:58:58.630Z",
   "alertas": [
     {
       "nivel": "amarillo",
@@ -10,7 +10,7 @@
       "instruccion": "1- Evit&#xE1; salir. 2- No saques la basura y limpi&#xE1; desag&#xFC;es y sumideros. 3- Desconect&#xE1; los electrodom&#xE9;sticos y cort&#xE1; el suministro el&#xE9;ctrico si ingresa agua 4- Cerr&#xE1; y alejate de puertas y ventanas. 5- Retir&#xE1; o asegur&#xE1; objetos que puedan ser arrastrados por el viento. 6- Si est&#xE1;s al aire libre, busc&#xE1; refugio inmediato en un edificio, casa o veh&#xED;culo cerrado.",
       "desde": "2026-12-23T09:00:00-03:00",
       "hasta": "2026-12-23T14:59:59-03:00",
-      "enviado": "2026-12-22T23:25:09-03:00"
+      "enviado": "2026-12-23T03:14:09-03:00"
     }
   ]
 }
