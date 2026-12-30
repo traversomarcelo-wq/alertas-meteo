@@ -1,6 +1,5 @@
 {
-  "ok": false,
-  "error": "Error: HTTP 504 en https://ssl.smn.gob.ar/CAP/AR.php",
-  "actualizado": "2026-12-30T18:07:28.325Z",
+  "ok": true,
+  "actualizado": "2026-12-30T23:40:28.685Z",
   "alertas": []
 }
